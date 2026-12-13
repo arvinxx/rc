@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.48.0](https://github.com/nekomeowww/rc/compare/v0.47.0...v0.48.0) (2026-12-13)
+
+
+### Features
+
+* **envd:** add E2B-compatible GET /metrics endpoint ([#381](https://github.com/nekomeowww/rc/issues/381)) ([979dc56](https://github.com/nekomeowww/rc/commit/979dc56cd676f3c5e72f5dea6b1da69f9ab0ffa3))
+* **rc-kube:** add cgroupfs OOM watcher and diagnostics CLI ([#380](https://github.com/nekomeowww/rc/issues/380)) ([3434b5a](https://github.com/nekomeowww/rc/commit/3434b5a872cf35fe08a56a6dd4b8bd0dd84a366b))
+* **workspaces:** support Block-mode home PVC (virtio-blk) via podvolume & blockdev ([#385](https://github.com/nekomeowww/rc/issues/385)) ([235d9b1](https://github.com/nekomeowww/rc/commit/235d9b1acca018a41056b033be060495e7438ec0))
+
 ## [0.47.0](https://github.com/nekomeowww/rc/compare/v0.46.0...v0.47.0) (2026-12-13)
 
 
